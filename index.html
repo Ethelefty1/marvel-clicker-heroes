@@ -10,17 +10,53 @@
 
 </head>
 
-<body class="flex flex-col h-screen">
-  <header class="bg-red-500 text-center font-sans  text-2xl italic">
+<body class="flex gap-4 flex-col h-screen">
+  <header class="  text-center rounded-2xl  text-5xl c italic">
     <h1>Marvel Clicker Heroes</h1>
   </header>
-  <main class="flex flex-1">
+  <main class="flex gap-4 flex-1">
 
-    <div class=" flex-1 bg-yellow-300">clicker
-     <p id="scoreDisplay"></p>
-      <button id="clicker"> <img src="/src/assets/marvel-logo.webp" alt=" clicker"></button>
+    <div class=" text-4xl text-center bg-white/50 rounded-2xl flex-1 gap-4 ">Clicker 
+      <p class="text-6xl text-center" id="scoreDisplay">0</p>
+  
+      <button class="active:scale-95 " id="clicker"> <img class="w-2xl" src="/src/assets/marvel-logo.webp" alt=" clicker"></button>
     </div>
-    <div class=" flex-1 bg-purple-700"> store</div>
+
+    <div class="flex-1">
+      
+
+      <div class="flex">
+        <div class="flex-1 gap-4 rounded-2xl bg-white/50  text-center text-4xl">
+Hero Store
+<br>
+<button id="spiderMan" class="active:scale-95"> 
+  <img class="h-50" src="/src/assets/spider-man.png" alt=" spider-man ">
+  <p id="spiderManCounter" class="">0 spider-man </p> 
+  <p> Cost= 100</p></button>
+<br>
+<button id="thor" class="active:scale-95"><img class="h-50" src="/src/assets/thor.png" alt=" thor"> <p id="thorCounter">0 Thor <br> Cost= 1000</p></button>
+<br>
+<button id="ironMan" class="active:scale-95"><img class="h-50" src="/src/assets/iron-man.png" alt=" iron-man"> <p id="ironManCounter">0 Iron Man<br> Cost= 100000</p></button>
+<br>
+<button id="captainAmerica" class="active:scale-95"><img class="h-50" src="/src/assets/captain-america.png" alt=" captain-america"> <p class=""> 0 Captain America <br> Cost= 1 million</p> </button>
+<br>
+        </div>
+
+        <div class="flex-1 gap-4 rounded-2xl text-4xl text-center bg-black/50 text-white">
+Villian store
+<br>
+<button id="venom" class="active:scale-95"> <img class="h-50" src="/src/assets/venom.png" alt=" venom"> <p class="">0 Venom <br> Cost= 10 million</p></button>
+<br>
+<button id="loki" class="active:scale-95"><img class="h-50" src="/src/assets/loki.png" alt=" loki">  <p class="">0 Loki <br> Cost= 5 billion</p></button>
+<br>
+<button id="ultron" class="active:scale-95"><img class="h-50" src="/src/assets/ultron.png" alt=" ultron">  <p class="">0 Ultron <br> Cost= 25 billion</p></button>
+<br>
+<button id="winterSoldier" class="active:scale-95"><img class="h-50" src="/src/assets/winter-soldier.png" alt=" winter-soldier">  <p class="">0 Winter Soldier <br> Cost= 3 trillion</p></button>
+        </div>
+      </div>
+
+    </div>
+
   </main>
   <script type="module" src="/src/main.js"></script>
 
